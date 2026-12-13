@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T11:37:45Z",
+  "updated": "2026-12-13T01:48:56Z",
   "us": [
     {
       "ticker": "XLC",
@@ -12,11 +12,11 @@
       "price_1w": 2.73,
       "price_2w": 3.26,
       "vol_surge_2w": 0.84,
-      "delta_1w": 0.01,
-      "delta_2w": 5.08,
-      "delta_4w": 4.89,
+      "delta_1w": 0.0,
+      "delta_2w": 0.01,
+      "delta_4w": 5.07,
       "delta_rs": 0.0,
-      "delta_vol": 0.01,
+      "delta_vol": 0.0,
       "delta_tech": 0.0,
       "rank": 1
     },
@@ -32,8 +32,8 @@
       "price_2w": -4.39,
       "vol_surge_2w": 0.95,
       "delta_1w": 0.0,
-      "delta_2w": -0.83,
-      "delta_4w": 0.28,
+      "delta_2w": 0.0,
+      "delta_4w": -0.83,
       "delta_rs": 0.0,
       "delta_vol": 0.0,
       "delta_tech": 0.0,
@@ -50,11 +50,11 @@
       "price_1w": -1.78,
       "price_2w": -1.29,
       "vol_surge_2w": 0.96,
-      "delta_1w": 0.03,
-      "delta_2w": -2.88,
-      "delta_4w": 1.31,
+      "delta_1w": 0.0,
+      "delta_2w": 0.03,
+      "delta_4w": -2.88,
       "delta_rs": 0.0,
-      "delta_vol": 0.06,
+      "delta_vol": 0.0,
       "delta_tech": 0.0,
       "rank": 3
     },
@@ -70,10 +70,10 @@
       "price_2w": -1.23,
       "vol_surge_2w": 0.89,
       "delta_1w": 0.0,
-      "delta_2w": -2.46,
-      "delta_4w": -0.41,
+      "delta_2w": 0.0,
+      "delta_4w": -2.46,
       "delta_rs": 0.0,
-      "delta_vol": -0.01,
+      "delta_vol": 0.0,
       "delta_tech": 0.0,
       "rank": 4
     },
@@ -88,11 +88,11 @@
       "price_1w": -3.79,
       "price_2w": -4.99,
       "vol_surge_2w": 0.87,
-      "delta_1w": 0.03,
-      "delta_2w": -0.45,
-      "delta_4w": -2.31,
+      "delta_1w": 0.0,
+      "delta_2w": 0.03,
+      "delta_4w": -0.45,
       "delta_rs": 0.0,
-      "delta_vol": 0.07,
+      "delta_vol": 0.0,
       "delta_tech": 0.0,
       "rank": 5
     },
@@ -107,11 +107,11 @@
       "price_1w": -3.9,
       "price_2w": -3.92,
       "vol_surge_2w": 0.78,
-      "delta_1w": -0.01,
-      "delta_2w": -1.53,
-      "delta_4w": -1.39,
+      "delta_1w": 0.0,
+      "delta_2w": -0.01,
+      "delta_4w": -1.55,
       "delta_rs": 0.0,
-      "delta_vol": -0.01,
+      "delta_vol": 0.0,
       "delta_tech": 0.0,
       "rank": 6
     },
@@ -127,10 +127,10 @@
       "price_2w": -4.39,
       "vol_surge_2w": 0.85,
       "delta_1w": 0.0,
-      "delta_2w": -3.45,
-      "delta_4w": -0.48,
+      "delta_2w": 0.0,
+      "delta_4w": -3.46,
       "delta_rs": 0.0,
-      "delta_vol": 0.01,
+      "delta_vol": 0.0,
       "delta_tech": 0.0,
       "rank": 7
     },
@@ -145,11 +145,11 @@
       "price_1w": -3.19,
       "price_2w": -2.57,
       "vol_surge_2w": 0.83,
-      "delta_1w": 0.01,
-      "delta_2w": -4.78,
-      "delta_4w": 0.81,
+      "delta_1w": 0.0,
+      "delta_2w": 0.01,
+      "delta_4w": -4.81,
       "delta_rs": 0.0,
-      "delta_vol": 0.03,
+      "delta_vol": 0.0,
       "delta_tech": 0.0,
       "rank": 8
     },
@@ -164,11 +164,11 @@
       "price_1w": -6.5,
       "price_2w": -4.62,
       "vol_surge_2w": 0.76,
-      "delta_1w": 0.02,
-      "delta_2w": -0.02,
-      "delta_4w": 0.59,
+      "delta_1w": 0.0,
+      "delta_2w": 0.02,
+      "delta_4w": -0.02,
       "delta_rs": 0.0,
-      "delta_vol": 0.04,
+      "delta_vol": 0.0,
       "delta_tech": 0.0,
       "rank": 9
     },
@@ -184,8 +184,8 @@
       "price_2w": -3.67,
       "vol_surge_2w": 0.75,
       "delta_1w": 0.0,
-      "delta_2w": -4.49,
-      "delta_4w": -3.76,
+      "delta_2w": 0.0,
+      "delta_4w": -4.49,
       "delta_rs": 0.0,
       "delta_vol": 0.0,
       "delta_tech": 0.0,
@@ -202,11 +202,11 @@
       "price_1w": -2.95,
       "price_2w": -2.55,
       "vol_surge_2w": 0.76,
-      "delta_1w": -0.01,
-      "delta_2w": -0.95,
-      "delta_4w": -4.28,
+      "delta_1w": 0.0,
+      "delta_2w": -0.01,
+      "delta_4w": -0.97,
       "delta_rs": 0.0,
-      "delta_vol": -0.02,
+      "delta_vol": 0.0,
       "delta_tech": 0.0,
       "rank": 11
     }
@@ -224,8 +224,8 @@
       "price_2w": 0.16,
       "vol_surge_2w": 1.5,
       "delta_1w": 0.0,
-      "delta_2w": 3.17,
-      "delta_4w": 2.59,
+      "delta_2w": 0.0,
+      "delta_4w": 3.17,
       "delta_rs": 0.0,
       "delta_vol": 0.0,
       "delta_tech": 0.0,
@@ -242,11 +242,11 @@
       "price_1w": -0.88,
       "price_2w": 3.3,
       "vol_surge_2w": 0.99,
-      "delta_1w": 0.19,
-      "delta_2w": -0.67,
-      "delta_4w": 0.39,
+      "delta_1w": 0.0,
+      "delta_2w": 0.19,
+      "delta_4w": -0.67,
       "delta_rs": 0.0,
-      "delta_vol": 0.37,
+      "delta_vol": 0.0,
       "delta_tech": 0.0,
       "rank": 2
     },
@@ -261,11 +261,11 @@
       "price_1w": 0.63,
       "price_2w": 1.62,
       "vol_surge_2w": 0.84,
-      "delta_1w": -0.18,
-      "delta_2w": 1.56,
-      "delta_4w": 2.73,
+      "delta_1w": 0.0,
+      "delta_2w": -0.18,
+      "delta_4w": 1.56,
       "delta_rs": 0.0,
-      "delta_vol": -0.36,
+      "delta_vol": 0.0,
       "delta_tech": 0.0,
       "rank": 3
     },
@@ -280,11 +280,11 @@
       "price_1w": -2.0,
       "price_2w": 1.05,
       "vol_surge_2w": 1.2,
-      "delta_1w": -0.14,
-      "delta_2w": -3.83,
-      "delta_4w": -0.48,
+      "delta_1w": 0.0,
+      "delta_2w": -0.14,
+      "delta_4w": -3.83,
       "delta_rs": 0.0,
-      "delta_vol": -0.29,
+      "delta_vol": 0.0,
       "delta_tech": 0.0,
       "rank": 4
     },
@@ -299,11 +299,11 @@
       "price_1w": -2.09,
       "price_2w": -1.75,
       "vol_surge_2w": 0.81,
-      "delta_1w": -0.11,
-      "delta_2w": 0.16,
-      "delta_4w": -3.81,
+      "delta_1w": 0.0,
+      "delta_2w": -0.11,
+      "delta_4w": 0.17,
       "delta_rs": 0.0,
-      "delta_vol": -0.23,
+      "delta_vol": 0.0,
       "delta_tech": 0.0,
       "rank": 5
     },
@@ -318,11 +318,11 @@
       "price_1w": -2.31,
       "price_2w": 0.91,
       "vol_surge_2w": 0.71,
-      "delta_1w": -0.03,
-      "delta_2w": -3.3,
-      "delta_4w": -2.31,
+      "delta_1w": 0.0,
+      "delta_2w": -0.03,
+      "delta_4w": -3.3,
       "delta_rs": 0.0,
-      "delta_vol": -0.05,
+      "delta_vol": 0.0,
       "delta_tech": 0.0,
       "rank": 6
     },
@@ -337,11 +337,11 @@
       "price_1w": -2.59,
       "price_2w": 2.03,
       "vol_surge_2w": 1.05,
-      "delta_1w": -0.08,
-      "delta_2w": -2.47,
-      "delta_4w": 0.85,
+      "delta_1w": 0.0,
+      "delta_2w": -0.08,
+      "delta_4w": -2.47,
       "delta_rs": 0.0,
-      "delta_vol": -0.16,
+      "delta_vol": 0.0,
       "delta_tech": 0.0,
       "rank": 7
     },
@@ -357,8 +357,8 @@
       "price_2w": 0.66,
       "vol_surge_2w": 0.46,
       "delta_1w": 0.0,
-      "delta_2w": -0.9,
-      "delta_4w": -3.82,
+      "delta_2w": 0.0,
+      "delta_4w": -0.9,
       "delta_rs": 0.0,
       "delta_vol": 0.0,
       "delta_tech": 0.0,
@@ -375,11 +375,11 @@
       "price_1w": -0.27,
       "price_2w": -1.99,
       "vol_surge_2w": 0.72,
-      "delta_1w": -0.08,
-      "delta_2w": 0.9,
-      "delta_4w": -0.39,
+      "delta_1w": 0.0,
+      "delta_2w": -0.08,
+      "delta_4w": 0.9,
       "delta_rs": 0.0,
-      "delta_vol": -0.15,
+      "delta_vol": 0.0,
       "delta_tech": 0.0,
       "rank": 9
     },
@@ -394,11 +394,11 @@
       "price_1w": -2.46,
       "price_2w": -2.85,
       "vol_surge_2w": 0.86,
-      "delta_1w": -0.05,
-      "delta_2w": -1.75,
-      "delta_4w": -1.97,
+      "delta_1w": 0.0,
+      "delta_2w": -0.05,
+      "delta_4w": -1.75,
       "delta_rs": 0.0,
-      "delta_vol": -0.1,
+      "delta_vol": 0.0,
       "delta_tech": 0.0,
       "rank": 10
     },
@@ -413,11 +413,11 @@
       "price_1w": -5.27,
       "price_2w": -1.44,
       "vol_surge_2w": 0.51,
-      "delta_1w": -0.09,
-      "delta_2w": -2.19,
-      "delta_4w": -5.45,
+      "delta_1w": 0.0,
+      "delta_2w": -0.09,
+      "delta_4w": -2.19,
       "delta_rs": 0.0,
-      "delta_vol": -0.18,
+      "delta_vol": 0.0,
       "delta_tech": 0.0,
       "rank": 11
     }
@@ -477,145 +477,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-20",
-      "us": {
-        "XLF": {
-          "s": 8.13,
-          "r": 6.66,
-          "v": 10.0,
-          "t": 5.3
-        },
-        "XLP": {
-          "s": 7.58,
-          "r": 10.0,
-          "v": 5.17,
-          "t": 10.0
-        },
-        "XLV": {
-          "s": 7.09,
-          "r": 6.72,
-          "v": 6.54,
-          "t": 9.81
-        },
-        "XLK": {
-          "s": 4.88,
-          "r": 0.0,
-          "v": 9.76,
-          "t": 0.0
-        },
-        "XLU": {
-          "s": 3.95,
-          "r": 8.64,
-          "v": 0.27,
-          "t": 5.26
-        },
-        "XLY": {
-          "s": 3.53,
-          "r": 7.23,
-          "v": 1.77,
-          "t": 0.78
-        },
-        "XLI": {
-          "s": 3.48,
-          "r": 5.43,
-          "v": 3.01,
-          "t": 0.47
-        },
-        "XLB": {
-          "s": 3.06,
-          "r": 4.79,
-          "v": 2.55,
-          "t": 0.73
-        },
-        "XLRE": {
-          "s": 3.01,
-          "r": 8.23,
-          "v": 0.0,
-          "t": 0.88
-        },
-        "XLC": {
-          "s": 2.82,
-          "r": 7.57,
-          "v": 0.2,
-          "t": 0.47
-        },
-        "XLE": {
-          "s": 2.2,
-          "r": 3.16,
-          "v": 0.67,
-          "t": 5.03
-        }
-      },
-      "eu": {
-        "EXH5.DE": {
-          "s": 7.53,
-          "r": 9.16,
-          "v": 5.65,
-          "t": 9.96
-        },
-        "EXH3.DE": {
-          "s": 5.83,
-          "r": 10.0,
-          "v": 1.65,
-          "t": 10.0
-        },
-        "EXH1.DE": {
-          "s": 5.69,
-          "r": 2.92,
-          "v": 7.79,
-          "t": 5.18
-        },
-        "EXH9.DE": {
-          "s": 5.44,
-          "r": 8.02,
-          "v": 2.3,
-          "t": 9.92
-        },
-        "EXV6.DE": {
-          "s": 5.0,
-          "r": 0.0,
-          "v": 10.0,
-          "t": 0.0
-        },
-        "EXV4.DE": {
-          "s": 4.61,
-          "r": 8.1,
-          "v": 0.57,
-          "t": 9.94
-        },
-        "EXH4.DE": {
-          "s": 3.07,
-          "r": 5.5,
-          "v": 2.11,
-          "t": 0.59
-        },
-        "EXV5.DE": {
-          "s": 2.89,
-          "r": 5.61,
-          "v": 1.81,
-          "t": 0.12
-        },
-        "EXV1.DE": {
-          "s": 2.64,
-          "r": 7.03,
-          "v": 0.18,
-          "t": 0.57
-        },
-        "EXV2.DE": {
-          "s": 2.48,
-          "r": 6.92,
-          "v": 0.0,
-          "t": 0.39
-        },
-        "EXV3.DE": {
-          "s": 0.68,
-          "r": 0.47,
-          "v": 0.89,
-          "t": 0.45
-        }
-      }
-    },
     {
       "date": "2026-11-21",
       "us": {
@@ -1452,6 +1313,145 @@
     },
     {
       "date": "2026-12-12",
+      "us": {
+        "XLC": {
+          "s": 8.85,
+          "r": 10.0,
+          "v": 9.1,
+          "t": 5.3
+        },
+        "XLB": {
+          "s": 6.05,
+          "r": 2.71,
+          "v": 10.0,
+          "t": 0.71
+        },
+        "XLRE": {
+          "s": 6.04,
+          "r": 4.72,
+          "v": 5.79,
+          "t": 9.96
+        },
+        "XLI": {
+          "s": 4.64,
+          "r": 3.43,
+          "v": 6.72,
+          "t": 0.5
+        },
+        "XLF": {
+          "s": 4.13,
+          "r": 1.85,
+          "v": 5.4,
+          "t": 5.23
+        },
+        "XLY": {
+          "s": 3.77,
+          "r": 2.65,
+          "v": 4.1,
+          "t": 5.3
+        },
+        "XLU": {
+          "s": 3.45,
+          "r": 0.61,
+          "v": 6.31,
+          "t": 0.57
+        },
+        "XLV": {
+          "s": 3.02,
+          "r": 3.8,
+          "v": 1.77,
+          "t": 5.37
+        },
+        "XLE": {
+          "s": 2.94,
+          "r": 0.0,
+          "v": 5.78,
+          "t": 0.32
+        },
+        "XLP": {
+          "s": 2.46,
+          "r": 2.74,
+          "v": 0.0,
+          "t": 10.0
+        },
+        "XLK": {
+          "s": 1.13,
+          "r": 1.98,
+          "v": 0.87,
+          "t": 0.0
+        }
+      },
+      "eu": {
+        "EXV3.DE": {
+          "s": 7.11,
+          "r": 5.89,
+          "v": 10.0,
+          "t": 0.35
+        },
+        "EXH4.DE": {
+          "s": 6.75,
+          "r": 10.0,
+          "v": 3.58,
+          "t": 9.72
+        },
+        "EXV2.DE": {
+          "s": 5.8,
+          "r": 9.34,
+          "v": 3.6,
+          "t": 4.87
+        },
+        "EXH9.DE": {
+          "s": 5.32,
+          "r": 6.74,
+          "v": 2.93,
+          "t": 9.95
+        },
+        "EXH5.DE": {
+          "s": 4.49,
+          "r": 3.76,
+          "v": 3.38,
+          "t": 9.89
+        },
+        "EXV4.DE": {
+          "s": 4.4,
+          "r": 7.53,
+          "v": 0.55,
+          "t": 9.95
+        },
+        "EXV6.DE": {
+          "s": 3.88,
+          "r": 8.73,
+          "v": 1.65,
+          "t": 0.0
+        },
+        "EXH3.DE": {
+          "s": 3.75,
+          "r": 6.42,
+          "v": 0.0,
+          "t": 10.0
+        },
+        "EXV5.DE": {
+          "s": 3.52,
+          "r": 7.86,
+          "v": 1.53,
+          "t": 0.06
+        },
+        "EXV1.DE": {
+          "s": 1.35,
+          "r": 2.33,
+          "v": 0.97,
+          "t": 0.32
+        },
+        "EXH1.DE": {
+          "s": 0.94,
+          "r": 0.0,
+          "v": 1.74,
+          "t": 0.46
+        }
+      }
+    },
+    {
+      "date": "2026-12-13",
       "us": {
         "XLC": {
           "s": 8.85,
