@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T22:02:24Z",
+  "updated": "2026-12-19T00:58:01Z",
   "us": [
     {
       "ticker": "XLF",
@@ -12,12 +12,12 @@
       "price_1w": 1.1,
       "price_2w": -2.73,
       "vol_surge_2w": 1.23,
-      "delta_1w": 2.5,
+      "delta_1w": 0.0,
       "delta_2w": 2.5,
-      "delta_4w": 2.05,
-      "delta_rs": 0.6,
-      "delta_vol": 4.6,
-      "delta_tech": -0.11,
+      "delta_4w": 2.53,
+      "delta_rs": 0.0,
+      "delta_vol": 0.0,
+      "delta_tech": 0.0,
       "rank": 1
     },
     {
@@ -31,12 +31,12 @@
       "price_1w": 2.09,
       "price_2w": -4.55,
       "vol_surge_2w": 1.16,
-      "delta_1w": 3.37,
+      "delta_1w": 0.0,
       "delta_2w": 3.37,
-      "delta_4w": 3.35,
-      "delta_rs": 3.55,
-      "delta_vol": 2.92,
-      "delta_tech": 4.47,
+      "delta_4w": 3.39,
+      "delta_rs": 0.0,
+      "delta_vol": 0.0,
+      "delta_tech": 0.0,
       "rank": 2
     },
     {
@@ -50,12 +50,12 @@
       "price_1w": 2.71,
       "price_2w": 5.52,
       "vol_surge_2w": 1.11,
-      "delta_1w": -3.68,
+      "delta_1w": 0.0,
       "delta_2w": -3.68,
-      "delta_4w": 1.4,
-      "delta_rs": -1.98,
-      "delta_vol": -7.36,
-      "delta_tech": 4.64,
+      "delta_4w": -3.67,
+      "delta_rs": 0.0,
+      "delta_vol": 0.0,
+      "delta_tech": 0.0,
       "rank": 3
     },
     {
@@ -69,12 +69,12 @@
       "price_1w": 1.68,
       "price_2w": -0.14,
       "vol_surge_2w": 1.05,
-      "delta_1w": -1.12,
+      "delta_1w": 0.0,
       "delta_2w": -1.12,
-      "delta_4w": -4.0,
-      "delta_rs": 0.07,
-      "delta_vol": -2.3,
-      "delta_tech": 0.04,
+      "delta_4w": -1.09,
+      "delta_rs": 0.0,
+      "delta_vol": 0.0,
+      "delta_tech": 0.0,
       "rank": 4
     },
     {
@@ -88,12 +88,12 @@
       "price_1w": 2.77,
       "price_2w": -3.24,
       "vol_surge_2w": 1.13,
-      "delta_1w": 0.97,
+      "delta_1w": 0.0,
       "delta_2w": 0.97,
-      "delta_4w": -2.48,
-      "delta_rs": 3.7,
-      "delta_vol": -0.6,
-      "delta_tech": -0.16,
+      "delta_4w": 0.97,
+      "delta_rs": 0.0,
+      "delta_vol": 0.0,
+      "delta_tech": 0.0,
       "rank": 5
     },
     {
@@ -107,12 +107,12 @@
       "price_1w": -0.79,
       "price_2w": -3.96,
       "vol_surge_2w": 0.98,
-      "delta_1w": 0.75,
+      "delta_1w": 0.0,
       "delta_2w": 0.75,
-      "delta_4w": -4.03,
-      "delta_rs": -1.98,
-      "delta_vol": 2.95,
-      "delta_tech": -0.19,
+      "delta_4w": 0.76,
+      "delta_rs": 0.0,
+      "delta_vol": 0.0,
+      "delta_tech": 0.0,
       "rank": 6
     },
     {
@@ -126,12 +126,12 @@
       "price_1w": 1.5,
       "price_2w": -2.74,
       "vol_surge_2w": 1.12,
-      "delta_1w": -0.91,
+      "delta_1w": 0.0,
       "delta_2w": -0.91,
-      "delta_4w": -3.37,
-      "delta_rs": 1.22,
-      "delta_vol": -2.61,
-      "delta_tech": -0.21,
+      "delta_4w": -0.91,
+      "delta_rs": 0.0,
+      "delta_vol": 0.0,
+      "delta_tech": 0.0,
       "rank": 7
     },
     {
@@ -145,11 +145,11 @@
       "price_1w": 7.82,
       "price_2w": 4.64,
       "vol_surge_2w": 0.83,
-      "delta_1w": 2.37,
+      "delta_1w": 0.0,
       "delta_2w": 2.37,
-      "delta_4w": 1.42,
-      "delta_rs": 8.02,
-      "delta_vol": -0.87,
+      "delta_4w": 2.36,
+      "delta_rs": 0.0,
+      "delta_vol": 0.0,
       "delta_tech": 0.0,
       "rank": 8
     },
@@ -164,12 +164,12 @@
       "price_1w": 2.08,
       "price_2w": -1.9,
       "vol_surge_2w": 0.94,
-      "delta_1w": -0.43,
+      "delta_1w": 0.0,
       "delta_2w": -0.43,
-      "delta_4w": -1.96,
-      "delta_rs": 1.24,
-      "delta_vol": -3.12,
-      "delta_tech": 4.6,
+      "delta_4w": -0.44,
+      "delta_rs": 0.0,
+      "delta_vol": 0.0,
+      "delta_tech": 0.0,
       "rank": 9
     },
     {
@@ -183,12 +183,12 @@
       "price_1w": -1.81,
       "price_2w": -6.9,
       "vol_surge_2w": 1.19,
-      "delta_1w": -4.39,
+      "delta_1w": 0.0,
       "delta_2w": -4.39,
-      "delta_4w": -5.22,
-      "delta_rs": -2.71,
-      "delta_vol": -6.79,
-      "delta_tech": -0.35,
+      "delta_4w": -4.39,
+      "delta_rs": 0.0,
+      "delta_vol": 0.0,
+      "delta_tech": 0.0,
       "rank": 10
     },
     {
@@ -202,223 +202,223 @@
       "price_1w": -0.16,
       "price_2w": -3.76,
       "vol_surge_2w": 0.81,
-      "delta_1w": -0.97,
+      "delta_1w": 0.0,
       "delta_2w": -0.97,
-      "delta_4w": -5.46,
-      "delta_rs": -0.84,
-      "delta_vol": 0.07,
-      "delta_tech": -4.71,
+      "delta_4w": -0.97,
+      "delta_rs": 0.0,
+      "delta_vol": 0.0,
+      "delta_tech": 0.0,
       "rank": 11
     }
   ],
   "eu": [
     {
-      "ticker": "EXH1.DE",
-      "name": "Oil & Gas",
-      "score": 7.5,
-      "rs": 4.94,
-      "volume": 10.0,
-      "technical": 5.15,
-      "rs_pct": 1.11,
-      "price_1w": 2.37,
-      "price_2w": -3.03,
-      "vol_surge_2w": 1.24,
-      "delta_1w": 6.56,
-      "delta_2w": 6.56,
-      "delta_4w": 4.37,
-      "delta_rs": 4.94,
-      "delta_vol": 8.26,
-      "delta_tech": 4.69,
-      "rank": 1
-    },
-    {
       "ticker": "EXV2.DE",
       "name": "Telecommunications",
-      "score": 6.87,
+      "score": 6.18,
       "rs": 10.0,
       "volume": 3.84,
-      "technical": 9.64,
-      "rs_pct": 5.25,
-      "price_1w": 4.92,
-      "price_2w": 5.58,
+      "technical": 5.07,
+      "rs_pct": 4.9,
+      "price_1w": 3.72,
+      "price_2w": 3.72,
       "vol_surge_2w": 0.91,
-      "delta_1w": 1.07,
-      "delta_2w": 1.07,
-      "delta_4w": 2.63,
-      "delta_rs": 0.66,
-      "delta_vol": 0.24,
-      "delta_tech": 4.77,
-      "rank": 2
+      "delta_1w": -0.69,
+      "delta_2w": 0.38,
+      "delta_4w": 0.2,
+      "delta_rs": 0.0,
+      "delta_vol": 0.0,
+      "delta_tech": -4.57,
+      "rank": 1
     },
     {
       "ticker": "EXV3.DE",
       "name": "Technology",
-      "score": 6.55,
-      "rs": 9.17,
+      "score": 5.94,
+      "rs": 9.4,
       "volume": 5.13,
-      "technical": 5.14,
-      "rs_pct": 4.57,
-      "price_1w": 5.01,
-      "price_2w": 2.68,
+      "technical": 0.57,
+      "rs_pct": 4.4,
+      "price_1w": 3.44,
+      "price_2w": 0.78,
       "vol_surge_2w": 1.79,
-      "delta_1w": -0.56,
-      "delta_2w": -0.56,
-      "delta_4w": 2.61,
-      "delta_rs": 3.28,
-      "delta_vol": -4.87,
-      "delta_tech": 4.79,
+      "delta_1w": -0.61,
+      "delta_2w": -1.17,
+      "delta_4w": -1.17,
+      "delta_rs": 0.23,
+      "delta_vol": 0.0,
+      "delta_tech": -4.57,
+      "rank": 2
+    },
+    {
+      "ticker": "EXH1.DE",
+      "name": "Oil & Gas",
+      "score": 5.9,
+      "rs": 2.32,
+      "volume": 10.0,
+      "technical": 0.59,
+      "rs_pct": -1.47,
+      "price_1w": -3.51,
+      "price_2w": -5.22,
+      "vol_surge_2w": 1.24,
+      "delta_1w": -1.6,
+      "delta_2w": 4.96,
+      "delta_4w": 4.87,
+      "delta_rs": -2.62,
+      "delta_vol": 0.0,
+      "delta_tech": -4.56,
       "rank": 3
     },
     {
       "ticker": "EXH4.DE",
       "name": "Industrial Goods & Services",
-      "score": 4.75,
-      "rs": 4.31,
+      "score": 5.12,
+      "rs": 5.36,
       "volume": 4.92,
-      "technical": 5.2,
-      "rs_pct": 0.6,
-      "price_1w": -0.52,
-      "price_2w": -1.4,
+      "technical": 5.21,
+      "rs_pct": 1.05,
+      "price_1w": -1.7,
+      "price_2w": -2.65,
       "vol_surge_2w": 1.17,
-      "delta_1w": -2.0,
-      "delta_2w": -2.0,
-      "delta_4w": -2.67,
-      "delta_rs": -5.69,
-      "delta_vol": 1.34,
-      "delta_tech": -4.52,
+      "delta_1w": 0.37,
+      "delta_2w": -1.63,
+      "delta_4w": -1.44,
+      "delta_rs": 1.05,
+      "delta_vol": 0.0,
+      "delta_tech": 0.01,
       "rank": 4
-    },
-    {
-      "ticker": "EXH3.DE",
-      "name": "Food & Beverage",
-      "score": 3.55,
-      "rs": 0.42,
-      "volume": 3.84,
-      "technical": 9.92,
-      "rs_pct": -2.59,
-      "price_1w": -2.39,
-      "price_2w": -3.46,
-      "vol_surge_2w": 0.73,
-      "delta_1w": -0.2,
-      "delta_2w": -0.2,
-      "delta_4w": -1.1,
-      "delta_rs": -6.0,
-      "delta_vol": 3.84,
-      "delta_tech": -0.08,
-      "rank": 5
-    },
-    {
-      "ticker": "EXH5.DE",
-      "name": "Insurance",
-      "score": 3.1,
-      "rs": 4.1,
-      "volume": 0.34,
-      "technical": 10.0,
-      "rs_pct": 0.42,
-      "price_1w": 1.83,
-      "price_2w": -0.29,
-      "vol_surge_2w": 0.85,
-      "delta_1w": -1.39,
-      "delta_2w": -1.39,
-      "delta_4w": -1.23,
-      "delta_rs": 0.34,
-      "delta_vol": -3.04,
-      "delta_tech": 0.11,
-      "rank": 6
     },
     {
       "ticker": "EXV4.DE",
       "name": "Health Care",
-      "score": 2.97,
-      "rs": 1.33,
+      "score": 3.39,
+      "rs": 2.52,
       "volume": 2.04,
-      "technical": 9.9,
-      "rs_pct": -1.84,
-      "price_1w": -1.77,
-      "price_2w": -4.04,
+      "technical": 9.92,
+      "rs_pct": -1.31,
+      "price_1w": -1.86,
+      "price_2w": -3.58,
       "vol_surge_2w": 0.66,
-      "delta_1w": -1.43,
-      "delta_2w": -1.43,
-      "delta_4w": -4.73,
-      "delta_rs": -6.2,
-      "delta_vol": 1.49,
-      "delta_tech": -0.05,
-      "rank": 7
+      "delta_1w": 0.42,
+      "delta_2w": -1.01,
+      "delta_4w": -1.04,
+      "delta_rs": 1.19,
+      "delta_vol": 0.0,
+      "delta_tech": 0.02,
+      "rank": 5
+    },
+    {
+      "ticker": "EXH3.DE",
+      "name": "Food & Beverage",
+      "score": 3.24,
+      "rs": 1.46,
+      "volume": 3.84,
+      "technical": 5.39,
+      "rs_pct": -2.19,
+      "price_1w": -2.23,
+      "price_2w": -2.83,
+      "vol_surge_2w": 0.73,
+      "delta_1w": -0.31,
+      "delta_2w": -0.51,
+      "delta_4w": -0.51,
+      "delta_rs": 1.04,
+      "delta_vol": 0.0,
+      "delta_tech": -4.53,
+      "rank": 6
     },
     {
       "ticker": "EXH9.DE",
       "name": "Utilities",
-      "score": 2.89,
-      "rs": 3.69,
+      "score": 3.11,
+      "rs": 4.32,
       "volume": 0.2,
-      "technical": 9.99,
-      "rs_pct": 0.09,
-      "price_1w": 0.08,
-      "price_2w": -1.91,
+      "technical": 10.0,
+      "rs_pct": 0.19,
+      "price_1w": -1.36,
+      "price_2w": -1.97,
       "vol_surge_2w": 0.81,
-      "delta_1w": -2.43,
-      "delta_2w": -2.43,
-      "delta_4w": -6.26,
-      "delta_rs": -3.05,
-      "delta_vol": -2.73,
-      "delta_tech": 0.04,
+      "delta_1w": 0.22,
+      "delta_2w": -2.21,
+      "delta_4w": -2.35,
+      "delta_rs": 0.63,
+      "delta_vol": 0.0,
+      "delta_tech": 0.01,
+      "rank": 7
+    },
+    {
+      "ticker": "EXH5.DE",
+      "name": "Insurance",
+      "score": 2.6,
+      "rs": 2.68,
+      "volume": 0.34,
+      "technical": 9.96,
+      "rs_pct": -1.18,
+      "price_1w": -1.73,
+      "price_2w": -1.3,
+      "vol_surge_2w": 0.85,
+      "delta_1w": -0.5,
+      "delta_2w": -1.89,
+      "delta_4w": -2.0,
+      "delta_rs": -1.42,
+      "delta_vol": 0.0,
+      "delta_tech": -0.04,
       "rank": 8
     },
     {
       "ticker": "EXV1.DE",
       "name": "Banks",
-      "score": 2.41,
+      "score": 2.4,
       "rs": 0.0,
       "volume": 4.71,
-      "technical": 0.34,
-      "rs_pct": -2.93,
-      "price_1w": -1.0,
-      "price_2w": -3.44,
+      "technical": 0.33,
+      "rs_pct": -3.4,
+      "price_1w": -4.09,
+      "price_2w": -5.63,
       "vol_surge_2w": 0.7,
-      "delta_1w": 1.06,
-      "delta_2w": 1.06,
-      "delta_4w": -0.69,
-      "delta_rs": -2.33,
-      "delta_vol": 3.74,
-      "delta_tech": 0.02,
+      "delta_1w": -0.01,
+      "delta_2w": 1.05,
+      "delta_4w": 1.0,
+      "delta_rs": 0.0,
+      "delta_vol": 0.0,
+      "delta_tech": -0.01,
       "rank": 9
     },
     {
       "ticker": "EXV6.DE",
       "name": "Basic Resources",
-      "score": 0.87,
-      "rs": 2.23,
+      "score": 1.37,
+      "rs": 3.67,
       "volume": 0.17,
       "technical": 0.0,
-      "rs_pct": -1.1,
-      "price_1w": -1.59,
-      "price_2w": -4.13,
+      "rs_pct": -0.35,
+      "price_1w": -3.43,
+      "price_2w": -5.44,
       "vol_surge_2w": 0.75,
-      "delta_1w": -3.01,
-      "delta_2w": -3.01,
-      "delta_4w": -5.48,
-      "delta_rs": -6.5,
-      "delta_vol": -1.48,
+      "delta_1w": 0.5,
+      "delta_2w": -2.51,
+      "delta_4w": -2.59,
+      "delta_rs": 1.44,
+      "delta_vol": 0.0,
       "delta_tech": 0.0,
       "rank": 10
     },
     {
       "ticker": "EXV5.DE",
       "name": "Automobiles & Parts",
-      "score": 0.19,
-      "rs": 0.5,
+      "score": 0.74,
+      "rs": 2.07,
       "volume": 0.0,
       "technical": 0.08,
-      "rs_pct": -2.51,
-      "price_1w": -1.01,
-      "price_2w": -1.27,
+      "rs_pct": -1.68,
+      "price_1w": -0.41,
+      "price_2w": -1.76,
       "vol_surge_2w": 0.69,
-      "delta_1w": -3.33,
-      "delta_2w": -3.33,
-      "delta_4w": -2.43,
-      "delta_rs": -7.36,
-      "delta_vol": -1.53,
-      "delta_tech": 0.02,
+      "delta_1w": 0.55,
+      "delta_2w": -2.78,
+      "delta_4w": -2.86,
+      "delta_rs": 1.57,
+      "delta_vol": 0.0,
+      "delta_tech": 0.0,
       "rank": 11
     }
   ],
@@ -477,145 +477,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2026-11-27",
-      "us": {
-        "XLF": {
-          "s": 6.43,
-          "r": 4.25,
-          "v": 6.93,
-          "t": 9.84
-        },
-        "XLP": {
-          "s": 6.21,
-          "r": 6.89,
-          "v": 4.6,
-          "t": 10.0
-        },
-        "XLB": {
-          "s": 5.76,
-          "r": 7.4,
-          "v": 3.39,
-          "t": 9.85
-        },
-        "XLY": {
-          "s": 5.13,
-          "r": 7.75,
-          "v": 1.88,
-          "t": 9.86
-        },
-        "XLK": {
-          "s": 5.0,
-          "r": 0.0,
-          "v": 10.0,
-          "t": 0.0
-        },
-        "XLV": {
-          "s": 5.0,
-          "r": 5.5,
-          "v": 3.19,
-          "t": 9.87
-        },
-        "XLRE": {
-          "s": 4.71,
-          "r": 4.6,
-          "v": 3.25,
-          "t": 9.85
-        },
-        "XLI": {
-          "s": 4.67,
-          "r": 6.67,
-          "v": 4.53,
-          "t": 0.45
-        },
-        "XLU": {
-          "s": 3.74,
-          "r": 4.7,
-          "v": 2.63,
-          "t": 5.18
-        },
-        "XLC": {
-          "s": 3.58,
-          "r": 10.0,
-          "v": 0.0,
-          "t": 0.51
-        },
-        "XLE": {
-          "s": 2.13,
-          "r": 3.28,
-          "v": 0.49,
-          "t": 4.93
-        }
-      },
-      "eu": {
-        "EXH5.DE": {
-          "s": 8.3,
-          "r": 8.4,
-          "v": 7.74,
-          "t": 9.94
-        },
-        "EXH3.DE": {
-          "s": 7.57,
-          "r": 6.56,
-          "v": 7.56,
-          "t": 9.96
-        },
-        "EXV4.DE": {
-          "s": 6.71,
-          "r": 10.0,
-          "v": 3.43,
-          "t": 10.0
-        },
-        "EXH1.DE": {
-          "s": 6.39,
-          "r": 1.79,
-          "v": 10.0,
-          "t": 5.08
-        },
-        "EXH4.DE": {
-          "s": 6.36,
-          "r": 6.61,
-          "v": 7.92,
-          "t": 0.56
-        },
-        "EXH9.DE": {
-          "s": 5.8,
-          "r": 7.35,
-          "v": 3.48,
-          "t": 9.91
-        },
-        "EXV3.DE": {
-          "s": 4.52,
-          "r": 1.08,
-          "v": 8.16,
-          "t": 0.41
-        },
-        "EXV5.DE": {
-          "s": 3.91,
-          "r": 7.06,
-          "v": 1.48,
-          "t": 4.66
-        },
-        "EXV1.DE": {
-          "s": 3.32,
-          "r": 4.47,
-          "v": 2.02,
-          "t": 5.0
-        },
-        "EXV2.DE": {
-          "s": 3.07,
-          "r": 6.72,
-          "v": 0.0,
-          "t": 4.82
-        },
-        "EXV6.DE": {
-          "s": 3.03,
-          "r": 0.0,
-          "v": 6.06,
-          "t": 0.0
-        }
-      }
-    },
     {
       "date": "2026-11-28",
       "us": {
@@ -1584,6 +1445,145 @@
         "EXV5.DE": {
           "s": 0.19,
           "r": 0.5,
+          "v": 0.0,
+          "t": 0.08
+        }
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "us": {
+        "XLF": {
+          "s": 6.63,
+          "r": 2.45,
+          "v": 10.0,
+          "t": 5.12
+        },
+        "XLE": {
+          "s": 6.31,
+          "r": 3.55,
+          "v": 8.7,
+          "t": 4.79
+        },
+        "XLC": {
+          "s": 5.17,
+          "r": 8.02,
+          "v": 1.74,
+          "t": 9.94
+        },
+        "XLRE": {
+          "s": 4.92,
+          "r": 4.79,
+          "v": 3.49,
+          "t": 10.0
+        },
+        "XLU": {
+          "s": 4.42,
+          "r": 4.31,
+          "v": 5.71,
+          "t": 0.41
+        },
+        "XLV": {
+          "s": 3.77,
+          "r": 1.82,
+          "v": 4.72,
+          "t": 5.18
+        },
+        "XLI": {
+          "s": 3.73,
+          "r": 4.65,
+          "v": 4.11,
+          "t": 0.29
+        },
+        "XLK": {
+          "s": 3.5,
+          "r": 10.0,
+          "v": 0.0,
+          "t": 0.0
+        },
+        "XLY": {
+          "s": 3.34,
+          "r": 3.89,
+          "v": 0.98,
+          "t": 9.9
+        },
+        "XLB": {
+          "s": 1.66,
+          "r": 0.0,
+          "v": 3.21,
+          "t": 0.36
+        },
+        "XLP": {
+          "s": 1.49,
+          "r": 1.9,
+          "v": 0.07,
+          "t": 5.29
+        }
+      },
+      "eu": {
+        "EXV2.DE": {
+          "s": 6.18,
+          "r": 10.0,
+          "v": 3.84,
+          "t": 5.07
+        },
+        "EXV3.DE": {
+          "s": 5.94,
+          "r": 9.4,
+          "v": 5.13,
+          "t": 0.57
+        },
+        "EXH1.DE": {
+          "s": 5.9,
+          "r": 2.32,
+          "v": 10.0,
+          "t": 0.59
+        },
+        "EXH4.DE": {
+          "s": 5.12,
+          "r": 5.36,
+          "v": 4.92,
+          "t": 5.21
+        },
+        "EXV4.DE": {
+          "s": 3.39,
+          "r": 2.52,
+          "v": 2.04,
+          "t": 9.92
+        },
+        "EXH3.DE": {
+          "s": 3.24,
+          "r": 1.46,
+          "v": 3.84,
+          "t": 5.39
+        },
+        "EXH9.DE": {
+          "s": 3.11,
+          "r": 4.32,
+          "v": 0.2,
+          "t": 10.0
+        },
+        "EXH5.DE": {
+          "s": 2.6,
+          "r": 2.68,
+          "v": 0.34,
+          "t": 9.96
+        },
+        "EXV1.DE": {
+          "s": 2.4,
+          "r": 0.0,
+          "v": 4.71,
+          "t": 0.33
+        },
+        "EXV6.DE": {
+          "s": 1.37,
+          "r": 3.67,
+          "v": 0.17,
+          "t": 0.0
+        },
+        "EXV5.DE": {
+          "s": 0.74,
+          "r": 2.07,
           "v": 0.0,
           "t": 0.08
         }
